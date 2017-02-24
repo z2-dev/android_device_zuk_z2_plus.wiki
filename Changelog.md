@@ -1,3 +1,10 @@
+**20170224**
+> * Fix doze gestures (pocket mode, wave) (thanks @lazaroid)
+> * Fix flip covers (thanks @RobBrownNZ)
+> * Added Japanese translation for U-Touch settings (from @lindwurm)
+> * Enable pstore/console-ramoops (thanks @SuperLamic)
+> * Upstream fixes and updates
+
 **20170217**
 > * Fix short tap + home double trigger
 > * Minor improvements to audio (from davidevinavil)
