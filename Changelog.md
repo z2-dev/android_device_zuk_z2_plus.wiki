@@ -1,4 +1,5 @@
 **20170224**
+ * Fix official root addon (thanks @SuperLamic)
  * Fix doze gestures (pocket mode, wave) (thanks @lazaroid)
  * Fix flip covers (thanks @RobBrownNZ)
  * Added some translations for U-Touch settings (marcolino, @lindwurm)
