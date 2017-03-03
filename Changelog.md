@@ -1,3 +1,8 @@
+**20170303**
+ * Tweaks to flip cover (from @RobBrownNZ)
+ * Fix Facebook Messenger videocall (and possibly other videocall apps)
+ * Upstream fixes and updates
+
 **20170224**
  * Fix official root addon (thanks @SuperLamic)
  * Fix doze gestures (pocket mode, wave) (thanks @lazaroid)
