@@ -1,3 +1,9 @@
+**20170314**
+ * Fix camera video recording
+ * Added Czech translation for U-Touch settings (thanks @SuperLamic)
+ * Minor fixes and tweaks (thanks @SuperLamic)
+ * Upstream fixes and updates, including single-hand mode
+
 **20170303**
  * Tweaks to flip cover (from @RobBrownNZ)
  * Fix Facebook Messenger videocall (and possibly other videocall apps)
