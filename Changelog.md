@@ -1,5 +1,6 @@
 **20170314**
  * Fix camera video recording
+ * Fix Bluetooth A2DP (untested!)
  * Added Czech translation for U-Touch settings (thanks @SuperLamic)
  * Minor fixes and tweaks (thanks @SuperLamic)
  * Upstream fixes and updates, including single-hand mode
