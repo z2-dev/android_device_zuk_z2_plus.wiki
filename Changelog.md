@@ -1,3 +1,11 @@
+**20170324**
+ * Use Snap instead of Camera2
+ * Fix for slowmotion recording
+ * Change the way gestures and homme button are handled (by @davidevinavil). Should improve long press/long tap actions.
+ * Fix for USB notification bug (by @SuperLamic).
+ * Enable activation/deactivation of SIM cards (thanks @diego-cr).
+ * Add Chinese translations for U-touch settings (thanks 连续旋转呸呸! on zukfans.eu)
+
 **20170314**
  * Fix camera video recording
  * Fix Bluetooth A2DP (untested!)
