@@ -5,6 +5,7 @@
  * Fix for USB notification bug (by @SuperLamic).
  * Enable activation/deactivation of SIM cards (thanks @diego-cr).
  * Add Chinese translations for U-touch settings (thanks 连续旋转呸呸! on zukfans.eu)
+ * Upstream fixes and updates, including new QuickSettings tiles!
 
 **20170314**
  * Fix camera video recording
