@@ -1,3 +1,6 @@
+**20170324-hotfix**
+ * Fix broken camera in previous release
+
 **20170324**
  * Use Snap instead of Camera2
  * Fix for slowmotion recording
