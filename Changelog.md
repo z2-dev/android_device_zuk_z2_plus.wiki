@@ -1,3 +1,5 @@
+## CHANGELOGS FOR NEW RELEASES (after 201703309 ARE IN THE RELEASES PAGE
+
 **20170324-hotfix**
  * Fix broken camera in previous release
 
